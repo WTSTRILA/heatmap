@@ -73,9 +73,7 @@ class EyeTracker:
         self.video_capture.release()
         cv2.destroyAllWindows()
 
-
 if __name__ == '__main__':
     video_capture = cv2.VideoCapture(0)
     eye_tracker = EyeTracker(video_capture, 1280, 820)
     eye_tracker.run()
-
